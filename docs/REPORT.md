@@ -24,7 +24,7 @@
 | Память диалога | SQLite-история + чекпоинтер LangGraph, сессии по `--session` | `app/memory.py` |
 | Трейсинг | LangSmith через переменные окружения | `app/tracing.py` |
 | Docker | `Dockerfile`, `docker-compose.yml`, `.dockerignore` | корень проекта |
-| Тесты | 62 теста без сети и модели | `tests/` |
+| Тесты | 69 тестов без сети и модели | `tests/` |
 | Двуязычные промпты | ru/en комплекты, переключение `PROMPT_LANG` и `--lang` | `app/prompts.py` |
 
 ---
